@@ -15,8 +15,6 @@ $git checkout FireX
 
 - ​Go to fds/Verification/GPU_Tests and follow the header notes on pbs_script.sh to submit a simple case.
 
-Try it and let me know.
-
 Some things to take into account:
 
 - How many node-hours we have left in our allocation:
