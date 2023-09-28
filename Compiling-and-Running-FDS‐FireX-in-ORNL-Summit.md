@@ -5,7 +5,7 @@ https://docs.olcf.ornl.gov/systems/summit_user_guide.html#
 
 Note the IBM Power9 compute nodes arrangement (2 CPU chips, 22 Phys cores per CPU chip, 6 GPU per node), different from the Cray AMD nodes (1 CPU chip, 32 Phys cores, 4 GPU) in Polaris.
 
- Same procedure as before to compile and run in Summit:
+ Same procedure as before to compile and run in Polaris:
 
 - ​Login to Summit.
 
@@ -24,6 +24,11 @@ Note you cannot submit cases in your home. You have to go to the scratch dirs:
     World (everyone can see it, including people outside of the project) : /gpfs/alpine/geo149/world-shared/
 
 These directories have a 90 day purge policy (https://docs.olcf.ornl.gov/accounts/olcf_policy_guide.html#data-use).
+
+Also Note:
+
+- To Define Resource sets associated to a GPU for PETSc solution avoiding several MPI processes GPU over subscription set the
+  environment variable **FDS_RANKS_PER_GPU** equal to MPI processes per GPU you have in your run.
 
 Accounting:
 
