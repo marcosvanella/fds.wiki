@@ -17,6 +17,9 @@ $git checkout FireX
 
 Some things to take into account:
 
+- To Define Resource sets associated to a GPU for PETSc solution avoiding several MPI processes GPU over subscription set the
+  environment variable **FDS_RANKS_PER_GPU** equal to MPI processes per GPU you have in your run.
+
 - How many node-hours we have left in our allocation:
 $sbank-list-allocations
  
